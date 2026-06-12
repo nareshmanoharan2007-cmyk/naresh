@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naresh Kumar | Cyber Security Trainer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#050505;
+    color:#fff;
+    font-family:'Poppins',sans-serif;
+    overflow-x:hidden;
+}
+
+/* Matrix Background */
+#matrix{
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:-1;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid #00ff88;
+    z-index:1000;
+}
+
+.logo{
+    font-family:'Orbitron',sans-serif;
+    font-size:24px;
+    color:#00ff88;
+    font-weight:800;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#00ff88;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.hero-content h1{
+    font-size:70px;
+    font-family:'Orbitron',sans-serif;
+    color:#00ff88;
+    text-shadow:0 0 20px #00ff88;
+}
+
+.hero-content h2{
+    margin-top:15px;
+    font-size:28px;
+    color:#fff;
+}
+
+.typing{
+    color:#00ff88;
+    margin-top:20px;
+    font-size:22px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:25px auto;
+    color:#ccc;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 35px;
+    margin:10px;
+    border:2px solid #00ff88;
+    color:#00ff88;
+    text-decoration:none;
+    border-radius:5px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#00ff88;
+    color:#000;
+    box-shadow:0 0 20px #00ff88;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    color:#00ff88;
+    margin-bottom:50px;
+    font-family:'Orbitron',sans-serif;
+}
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.card{
+    background:#0c0c0c;
+    border:1px solid #00ff88;
+    border-radius:15px;
+    padding:25px;
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px #00ff88;
+}
+
+.skills-grid,
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.skill{
+    text-align:center;
+    padding:30px;
+    border:1px solid #00ff88;
+    border-radius:15px;
+    background:#0b0b0b;
+}
+
+.skill h3{
+    color:#00ff88;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact p{
+    margin:10px 0;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    border-top:1px solid #00ff88;
+}
+
+.glow{
+    color:#00ff88;
+}
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:45px;
+}
+
+.about{
+    grid-template-columns:1fr;
+}
+
+nav ul{
+    display:none;
+}
+}
+</style>
+</head>
+<body>
+
+<canvas id="matrix"></canvas>
+
+<nav>
+<div class="logo">NARESH.EXE</div>
+
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Naresh Kumar</h1>
+
+<h2>Cyber Security Trainer</h2>
+
+<div class="typing"></div>
+
+<p>
+Passionate Cyber Security Trainer and MERN Stack Developer with experience in
+Ethical Hacking, Web Security, Python Development, and Full Stack Application
+Development. Dedicated to helping students and professionals build practical
+cybersecurity and software development skills.
+</p>
+
+<a href="#contact" class="btn">Hire Me</a>
+<a href="#skills" class="btn">View Skills</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="title">About Me</h2>
+
+<div class="about">
+
+<div class="card">
+<h3 class="glow">Who Am I?</h3>
+<br>
+<p>
+I am Naresh Kumar, a Cyber Security Trainer with expertise in Ethical Hacking,
+Cyber Security Training, Python Programming, and MERN Stack Development.
+I enjoy teaching, building secure applications, and helping organizations
+improve their security posture.
+</p>
+</div>
+
+<div class="card">
+<h3 class="glow">Professional Experience</h3>
+<br>
+<p>
+Worked with Livewire India as a Cyber Security Trainer and Technical Mentor.
+Delivered practical cybersecurity workshops, ethical hacking sessions,
+web security training, and programming courses for students and professionals.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2 class="title">Technical Skills</h2>
+
+<div class="skills-grid">
+
+<div class="skill">
+<h3>MERN Stack</h3>
+<p>MongoDB, Express.js, React.js, Node.js</p>
+</div>
+
+<div class="skill">
+<h3>Cyber Security</h3>
+<p>Network Security, Security Auditing, Threat Analysis</p>
+</div>
+
+<div class="skill">
+<h3>Ethical Hacking</h3>
+<p>VAPT, OWASP, Penetration Testing</p>
+</div>
+
+<div class="skill">
+<h3>Python</h3>
+<p>Automation, Security Tools, Scripting</p>
+</div>
+
+<div class="skill">
+<h3>Linux</h3>
+<p>Kali Linux, Ubuntu, Server Administration</p>
+</div>
+
+<div class="skill">
+<h3>Web Security</h3>
+<p>XSS, SQL Injection, Authentication Security</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="experience">
+
+<h2 class="title">Services</h2>
+
+<div class="services-grid">
+
+<div class="card">
+<h3 class="glow">Cyber Security Training</h3>
+<p>
+Professional cybersecurity training programs for students and organizations.
+</p>
+</div>
+
+<div class="card">
+<h3 class="glow">Ethical Hacking Workshops</h3>
+<p>
+Hands-on penetration testing and ethical hacking sessions.
+</p>
+</div>
+
+<div class="card">
+<h3 class="glow">MERN Development</h3>
+<p>
+Full stack web application development using modern technologies.
+</p>
+</div>
+
+<div class="card">
+<h3 class="glow">Python Development</h3>
+<p>
+Automation tools, scripts, and backend development.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="title">Contact Me</h2>
+
+<div class="contact">
+
+<p><strong>Name:</strong> Naresh Kumar</p>
+<p><strong>Role:</strong> Cyber Security Trainer & MERN Developer</p>
+<p><strong>Company Experience:</strong> Livewire India</p>
+<p><strong>Skills:</strong> Cyber Security, Ethical Hacking, MERN, Python</p>
+
+<a href="mailto:yourmail@example.com" class="btn">
+Send Email
+</a>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 Naresh Kumar | Cyber Security Trainer
+</footer>
+
+<script>
+
+/* Typing Effect */
+
+const words = [
+"Cyber Security Trainer",
+"Ethical Hacker",
+"MERN Stack Developer",
+"Python Developer",
+"Security Researcher"
+];
+
+let i=0;
+let j=0;
+let current="";
+let isDeleting=false;
+
+function type(){
+
+current=words[i];
+
+if(!isDeleting){
+document.querySelector(".typing").textContent=
+current.substring(0,j++);
+}else{
+document.querySelector(".typing").textContent=
+current.substring(0,j--);
+}
+
+if(j>current.length+1){
+isDeleting=true;
+}
+
+if(j===0){
+isDeleting=false;
+i=(i+1)%words.length;
+}
+
+setTimeout(type,isDeleting?50:120);
+}
+
+type();
+
+/* Matrix Rain */
+
+const canvas=document.getElementById("matrix");
+const ctx=canvas.getContext("2d");
+
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+
+const chars="01ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+const fontSize=14;
+const columns=canvas.width/fontSize;
+
+const drops=[];
+
+for(let x=0;x<columns;x++){
+drops[x]=1;
+}
+
+function draw(){
+
+ctx.fillStyle="rgba(0,0,0,0.05)";
+ctx.fillRect(0,0,canvas.width,canvas.height);
+
+ctx.fillStyle="#00ff88";
+ctx.font=fontSize+"px monospace";
+
+for(let i=0;i<drops.length;i++){
+
+const text=
+chars.charAt(Math.floor(Math.random()*chars.length));
+
+ctx.fillText(
+text,
+i*fontSize,
+drops[i]*fontSize
+);
+
+if(
+drops[i]*fontSize>canvas.height &&
+Math.random()>0.975
+){
+drops[i]=0;
+}
+
+drops[i]++;
+}
+
+}
+
+setInterval(draw,35);
+
+window.addEventListener("resize",()=>{
+canvas.width=window.innerWidth;
+canvas.height=window.innerHeight;
+});
+
+</script>
+
+</body>
+</html>
